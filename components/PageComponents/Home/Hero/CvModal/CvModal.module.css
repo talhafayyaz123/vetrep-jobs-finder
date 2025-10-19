@@ -1,0 +1,13 @@
+.modal_container {
+	max-height: 85vh;
+	overflow-y: auto;
+}
+
+.modal_wrapper {
+	min-width: 600px;
+	width: 900px;
+	max-width: 90vw;
+	height: 100%;
+	min-height: 400px;
+	padding: 2rem 1rem;
+}

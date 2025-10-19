@@ -1,0 +1,13 @@
+.profile_wrapper {
+	position: absolute;
+	top: 110%;
+	right: 0;
+	min-width: 220px;
+	width: 100%;
+	border-radius: 7px;
+}
+
+.show_profile_menu {
+	visibility: visible;
+	grid-template-rows: 1fr;
+}

@@ -1,0 +1,21 @@
+.heading_wrapper {
+	margin-bottom: 2rem;
+}
+
+.related_job_wrapper {
+	display: grid;
+	grid-template-columns: repeat(3, 1fr);
+	gap: 1.5rem;
+}
+
+@media all and (max-width: 1100px) {
+	.related_job_wrapper {
+		grid-template-columns: repeat(2, 1fr);
+	}
+}
+
+@media all and (max-width: 800px) {
+	.related_job_wrapper {
+		grid-template-columns: 1fr;
+	}
+}

@@ -1,0 +1,79 @@
+.link_wrapper {
+	width: 100%;
+}
+.card:hover img {
+	transform: scale(1.1);
+}
+
+.img_wrapper {
+	position: relative;
+	width: 100%;
+	padding-top: 60%;
+	border-radius: 10px;
+	margin-bottom: 1rem;
+	overflow: hidden;
+}
+
+.content ul {
+	display: flex;
+	flex-wrap: wrap;
+	margin-bottom: 10px;
+}
+
+.content ul li {
+	position: relative;
+
+	color: var(--lite-gray);
+}
+
+.content ul li:first-child {
+	margin-right: 1rem;
+}
+
+.content ul li:last-child {
+	margin-left: 1rem;
+}
+
+.content ul li:last-child::before {
+	position: absolute;
+	left: -1rem;
+	top: 50%;
+	margin-top: -3px;
+	height: 6px;
+	width: 6px;
+	background: var(--lite-gray);
+	border-radius: 5px;
+	content: '';
+}
+
+.content h3:hover {
+	color: var(--blue-color);
+}
+
+.content button {
+	margin-top: 0.25rem;
+	color: var(--blue-color);
+	background-color: transparent;
+	padding: 0;
+}
+
+.content button:hover svg {
+	transform: translateX(2.5px);
+}
+
+.content button svg {
+	width: 15px;
+}
+
+.no_img img {
+	width: 200px !important;
+	height: 200px !important;
+	margin: auto;
+}
+
+@media screen and (max-width: 800px) {
+	.no_img img {
+		width: 150px !important;
+		height: 150px !important;
+	}
+}

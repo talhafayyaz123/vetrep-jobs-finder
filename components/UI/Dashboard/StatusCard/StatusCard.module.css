@@ -1,0 +1,95 @@
+.card {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	justify-content: space-between;
+	background-color: var(--white);
+	border-radius: 8px;
+	padding: 2rem 1rem;
+}
+
+.svg_container {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	width: 50%;
+}
+
+.svg_wrapper {
+	height: 50px;
+	width: 50px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	border-radius: 8px;
+	margin-right: 0.5rem;
+}
+
+.content_wrapper {
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+	text-align: center;
+	width: 50%;
+}
+
+.content_wrapper p {
+	line-height: 1.2;
+}
+
+.apply .svg_wrapper {
+	background-color: var(--lite-blue);
+	color: var(--blue-color);
+}
+
+.apply h4 {
+	color: var(--blue-color);
+}
+
+.alert .svg_wrapper {
+	background-color: var(--lite-red);
+	color: var(--red);
+}
+
+.alert h4 {
+	color: var(--red);
+}
+
+.message .svg_wrapper {
+	background-color: var(--lite-orange);
+	color: var(--dark-orange);
+}
+
+.message h4 {
+	color: var(--dark-orange);
+}
+
+.approved .svg_wrapper {
+	background-color: var(--lite-green);
+	color: var(--green);
+}
+
+.approved h4 {
+	color: var(--green);
+}
+
+@media all and (max-width: 600px) {
+	.card {
+		padding: 1rem;
+		flex-direction: column;
+	}
+
+	.svg_container {
+		width: 100%;
+	}
+
+	.svg_wrapper {
+		margin-right: 0;
+	}
+
+	.content_wrapper {
+		width: 100%;
+		margin-top: 0.5rem;
+	}
+}

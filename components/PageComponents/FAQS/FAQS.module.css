@@ -1,0 +1,13 @@
+.hero {
+	background-color: var(--lite-blue);
+}
+
+.faq_wrapper h2 {
+	text-align: center;
+	width: 100%;
+}
+
+.faq_wrapper h4 {
+	margin-top: 2.5rem;
+	margin-bottom: 1rem;
+}

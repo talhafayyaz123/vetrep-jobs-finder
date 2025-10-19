@@ -1,0 +1,170 @@
+/*  */
+
+.hero_wrapper {
+	background-color: var(--new-lite-white);
+}
+
+.card {
+	position: relative;
+	display: flex;
+}
+
+.follow_card {
+	padding: 2rem 0;
+	border-radius: 1rem;
+}
+
+.follow_wrapper {
+	display: flex;
+	/* align-items: center; */
+	justify-content: space-between;
+}
+
+.follow_wrapper .card {
+	margin-right: 0.5rem;
+}
+
+.logo {
+	margin-right: 20px;
+}
+
+.logo img {
+	border-radius: 50%;
+}
+
+.comp_content {
+	display: flex;
+	flex-direction: column;
+}
+
+.comp_content h4 {
+	word-break: break-word;
+}
+
+.location_wrapper {
+	display: flex;
+	align-items: center;
+	flex-wrap: wrap;
+	margin: 3px 0;
+}
+
+.location_wrapper div:not(:last-of-type) {
+	margin-right: 1rem;
+}
+
+.location_wrapper div {
+	margin: 4px 0;
+}
+
+.location_wrapper svg {
+	margin-right: 3px;
+}
+
+.type,
+.lctn {
+	display: flex;
+	align-items: center;
+	color: var(--lite-gray);
+}
+
+.type p {
+	max-height: 400px;
+	overflow-y: auto;
+}
+
+.position_wrapper {
+	margin-top: 1rem;
+}
+
+.position_wrapper span {
+	padding: 5px 20px;
+	border-radius: 50px;
+	background-color: var(--lite-blue);
+	display: inline-block;
+}
+
+.btn_view {
+	margin-top: 1rem;
+}
+
+.btn_view svg {
+	margin-right: 0.5rem;
+	margin-left: 0 !important;
+}
+
+.loader {
+	margin-left: 0.5rem;
+}
+
+.follow_btns {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: flex-end;
+}
+
+.follow_btns svg {
+	margin-right: 0.5rem;
+	margin-left: 0 !important;
+}
+
+.follow_btns .position {
+	display: flex;
+	align-items: center;
+}
+
+.follow_btns .position_wrapper {
+	margin-top: 0;
+}
+
+.follow_btns .position_wrapper span {
+	margin-top: 0rem;
+}
+
+@media all and (max-width: 800px) {
+	.position_wrapper span {
+		padding: 5px 10px;
+	}
+}
+
+@media all and (max-width: 600px) {
+	.hero_wrapper {
+		padding: 3rem 0 !important;
+	}
+
+	.card {
+		flex-direction: column;
+	}
+
+	.logo img {
+		width: 50px;
+		height: 50px;
+	}
+}
+
+@media all and (max-width: 480px) {
+	.follow_wrapper {
+		flex-direction: column;
+		align-items: flex-start;
+	}
+
+	.follow_btns {
+		flex-direction: row;
+		justify-content: space-between;
+		flex-wrap: wrap;
+		width: 100%;
+		margin-top: 1rem;
+	}
+
+	.follow_btns .position_wrapper {
+		margin: 0.5rem 1rem 0.5rem 0;
+	}
+
+	.follow_btns .btn_view {
+		margin: 0;
+	}
+
+	.follow_card .follow_btn_view {
+		margin: 0.5rem 0 !important;
+	}
+}

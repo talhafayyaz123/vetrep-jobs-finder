@@ -1,0 +1,206 @@
+.applied_jobs_wrapper {
+	background-color: var(--white);
+	padding: 2rem;
+	border-radius: 8px;
+	min-height: 100%;
+}
+
+.heading_wrapper {
+	margin-bottom: 2.5rem;
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+}
+
+.headings {
+	position: sticky;
+	top: 73px;
+	z-index: 5;
+	background-color: var(--new-lite-white);
+	color: var(--primary);
+	border-radius: 8px;
+}
+
+.wrapper {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	padding: 1.25rem !important;
+}
+
+.div_innn_wrapper {
+	display: flex;
+	align-items: center;
+}
+
+.wrapper div {
+	text-align: center;
+}
+
+.div_innn_wrapper div:nth-child(1) {
+	width: 150px;
+}
+
+.div_innn_wrapper div:nth-child(2) {
+	width: 100px;
+}
+
+.div_innn_wrapper div:nth-child(3) {
+	width: 100px;
+}
+
+.data_wrapper:not(:last-of-type) {
+	border-bottom: 1px solid var(--gray-border);
+}
+
+/* card */
+
+.featured_card {
+	display: flex;
+}
+
+.f_logo {
+	margin-right: 20px;
+}
+
+.f_logo img {
+	border-radius: 8px;
+}
+
+.f_job_content {
+	display: flex;
+	flex-direction: column;
+	margin-right: 0.25rem;
+	text-align: left !important;
+}
+
+.f_job_content h5 {
+	word-break: break-word;
+}
+
+.location_wrapper {
+	display: flex;
+	align-items: center;
+	flex-wrap: wrap;
+	margin: 3px 0;
+}
+
+.location_wrapper div:not(:last-of-type) {
+	margin-right: 1rem;
+}
+
+.location_wrapper div {
+	margin: 4px 0;
+}
+
+.location_wrapper svg {
+	margin-right: 3px;
+	min-width: 20px;
+	max-width: 20px;
+}
+
+.type,
+.lctn {
+	display: flex;
+	align-items: center;
+	color: var(--lite-gray);
+}
+
+.time {
+	display: flex;
+	flex-direction: column;
+}
+
+.type span,
+.lctn span {
+	word-break: break-word;
+	text-align: left;
+}
+
+.pending,
+.approved,
+.in_review,
+.declined,
+.hired {
+	text-align: center;
+	padding: 0.25rem 1rem;
+	border-radius: 30px;
+}
+
+.pending {
+	color: var(--blue-color);
+	background-color: var(--lite-blue);
+}
+
+.approved {
+	color: var(--green);
+	background-color: var(--lite-green);
+}
+
+.hired {
+	color: var(--white);
+	background-color: var(--green);
+	font-weight: 600 !important;
+}
+
+.declined {
+	color: var(--red);
+	background-color: var(--lite-red);
+}
+
+.in_review {
+	color: var(--orange);
+	background-color: var(--lite-red);
+}
+
+.page_loader {
+	margin-left: 1rem;
+}
+
+.pagination_btn_wrapper {
+	margin-top: 2rem;
+	display: flex;
+	justify-content: center;
+	width: 100%;
+}
+
+.no_job {
+	display: flex;
+	flex-direction: column;
+}
+
+.no_job button {
+	margin-top: 1.5rem;
+}
+
+@media all and (max-width: 800px) {
+	.applied_jobs_wrapper {
+		padding: 2rem 1rem;
+		min-height: 70vh;
+	}
+
+	.headings {
+		position: relative;
+		top: 0;
+	}
+
+	.table_wrapper {
+		width: 100%;
+		overflow-y: hidden;
+		overflow-x: auto;
+	}
+
+	.table_inner_wrapper {
+		min-width: 750px;
+	}
+}
+
+@media all and (max-width: 480px) {
+	.heading_wrapper {
+		flex-wrap: wrap;
+	}
+
+	.heading_wrapper h5 {
+		margin: 0.5rem 0.5rem 0.5rem 0;
+	}
+}

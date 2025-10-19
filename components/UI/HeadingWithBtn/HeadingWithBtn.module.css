@@ -1,0 +1,21 @@
+.main_wrapper {
+	display: flex;
+	justify-content: space-between;
+	align-items: flex-start;
+	flex-wrap: wrap;
+}
+
+.btn {
+	color: var(--lite-black);
+	margin-top: 1rem;
+	background-color: transparent;
+	padding: 0;
+}
+
+.btn:hover svg {
+	transform: translateX(2.5px);
+}
+
+.btn svg {
+	width: 15px;
+}

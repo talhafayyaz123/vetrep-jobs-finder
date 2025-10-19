@@ -1,0 +1,41 @@
+.heading_wrapper {
+	text-align: center;
+}
+
+.article_wrapper {
+	display: grid;
+	grid-template-columns: repeat(3, 1fr);
+	gap: 1.5rem;
+	/* row-gap: 2rem; */
+}
+
+.view_btn {
+	text-align: center;
+	/* margin-top: 2.5rem; */
+}
+
+.view_btn button {
+	background-color: var(--blue-color);
+	color: var(--white);
+}
+
+@media all and (max-width: 1100px) {
+	.article_wrapper {
+		grid-template-columns: repeat(2, 1fr);
+		gap: 1rem;
+	}
+
+	.last {
+		transform: translateX(calc(50% + 1rem));
+	}
+}
+
+@media all and (max-width: 600px) {
+	.article_wrapper {
+		grid-template-columns: 1fr;
+	}
+
+	.last {
+		transform: translateX(0);
+	}
+}

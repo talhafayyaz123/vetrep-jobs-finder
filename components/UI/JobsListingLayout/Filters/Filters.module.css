@@ -1,0 +1,232 @@
+.search_wrapper,
+.location_wrapper,
+.category_wrapper,
+.job_type_wrapper,
+.date_posted_wrapper,
+.experience_wrapper,
+.salary_wrapper {
+	margin-bottom: 1.5rem;
+}
+
+.search_input_wrapper,
+.location_input_wrapper {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	background: var(--white);
+	border: 1px solid var(--gray-border);
+	box-shadow: var(--box-shadow-new);
+	border-radius: 8px;
+	position: relative;
+}
+
+.search_input_wrapper input,
+.location_input_wrapper input {
+	width: 100%;
+	background-color: var(--white);
+	padding: 20px 10px 20px 40px;
+	border-radius: 8px;
+}
+
+.search_input_wrapper svg,
+.location_input_wrapper svg,
+.loader {
+	position: absolute;
+	left: 17px;
+	top: 17px;
+	width: 15px;
+}
+
+/* salary */
+
+.input_range {
+	margin-top: 1rem;
+	padding: 1rem 0.5rem;
+}
+
+.slry_values_wrapper {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+
+.slry_values {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	background: var(--lite-blue);
+	color: var(--blue-color);
+	width: max-content;
+	padding: 0.5rem;
+	border-radius: 5px;
+}
+
+.slry_values span:first-child {
+	margin-right: 0.5rem;
+}
+
+.tags {
+	display: flex;
+	flex-wrap: wrap;
+}
+
+.tags span {
+	background: var(--white);
+	border-radius: 4px;
+	color: var(--lite-gray);
+	padding: 5px 20px;
+	margin: 0.4rem 0.75rem 0.4rem 0;
+	cursor: pointer;
+	transition: all 0.3s ease;
+}
+
+.tags span:last-of-type {
+	margin-right: 0px;
+}
+
+.tags span:hover {
+	background-color: var(--lite-blue);
+	color: var(--blue-color);
+}
+
+.active_tag {
+	background-color: var(--lite-blue) !important;
+	color: var(--blue-color) !important;
+}
+
+/* filter  */
+.dropdown_wrapper {
+	display: flex;
+	align-items: center;
+	font-size: 12px;
+	padding: 1rem;
+	width: 100%;
+}
+
+.dropdown_container {
+	position: relative;
+}
+
+.dropdown_text_wrapper {
+	display: flex;
+	justify-content: space-between;
+	flex-grow: 1;
+}
+
+.filter_main_svg {
+	margin-right: 1rem;
+}
+
+.dropdown_wrapper {
+	background-color: var(--white);
+	border: 1px solid var(--gray-border);
+	-webkit-border-radius: 8px;
+	-moz-border-radius: 8px;
+	-ms-border-radius: 8px;
+	-o-border-radius: 8px;
+	border-radius: 8px;
+	cursor: pointer;
+	transition: all 0.3s ease-in-out;
+}
+
+/* .dropdown_wrapper:hover {
+	border-color: var(--primary);
+}
+
+.active_view {
+	border-color: var(--primary);
+} */
+
+.dropdown_text_wrapper svg {
+	min-width: 15px;
+	max-width: 15px;
+	margin-left: 5px;
+}
+
+.dropdown_menu {
+	position: absolute;
+	top: 3.5rem;
+	right: 0;
+	background-color: var(--white);
+	width: 250px;
+	z-index: 9;
+	-webkit-border-radius: 8px;
+	-moz-border-radius: 8px;
+	-ms-border-radius: 8px;
+	-o-border-radius: 8px;
+	border-radius: 8px;
+	border: 1px solid var(--gray-border);
+	box-shadow: 0 3px 18px var(--dark-shadow);
+	overflow: hidden;
+	max-height: 400px;
+	overflow-y: auto;
+}
+
+.dropdown_menu li {
+	cursor: pointer;
+	padding: 0.5rem 1rem;
+	color: var(--lite-gray);
+}
+
+.dropdown_menu li:first-of-type {
+	margin-top: 0.5rem;
+}
+
+.dropdown_menu li:last-of-type {
+	margin-bottom: 0.75rem;
+}
+
+.active_sort {
+	background-color: var(--blue-color);
+	position: relative;
+	color: var(--white) !important;
+}
+
+/* .active_sort::after {
+	content: '';
+	position: absolute;
+	top: 0;
+	left: 0;
+	width: 4px;
+	height: 100%;
+	background-color: var(--primary);
+} */
+
+.dropdown_menu li:hover:not(.active_sort) {
+	background-color: var(--lite-blue);
+	color: var(--lite-gray);
+}
+
+@media all and (max-width: 800px) {
+	.dropdown_container {
+		margin-right: 0;
+	}
+}
+
+@media all and (max-width: 480px) {
+	.dropdown_container {
+		margin-right: 0;
+		margin-left: 0.5rem;
+	}
+
+	.dropdown_wrapper {
+		padding: 0.5rem;
+		-webkit-border-radius: 7.5px;
+		-moz-border-radius: 7.5px;
+		-ms-border-radius: 7.5px;
+		-o-border-radius: 7.5px;
+		border-radius: 7.5px;
+		width: 200px;
+	}
+}
+
+@media all and (max-width: 360px) {
+	.sort_wrapper {
+		margin-top: 0.5rem;
+		margin-bottom: 0.5rem;
+	}
+
+	.dropdown_menu {
+		width: 225px;
+	}
+}

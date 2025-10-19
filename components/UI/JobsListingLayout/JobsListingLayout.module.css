@@ -1,0 +1,14 @@
+.filter_wrapper {
+	padding: 2rem 1.5rem;
+}
+
+.filter_wrapper h5 {
+	color: var(--lite-black);
+	margin-bottom: 1rem;
+}
+
+@media all and (max-width: 1100px) {
+	.filter_wrapper {
+		display: none;
+	}
+}

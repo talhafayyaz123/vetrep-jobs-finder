@@ -1,0 +1,66 @@
+.job_wrapper {
+	position: relative;
+	overflow: hidden;
+}
+
+.content {
+	text-align: center;
+	color: var(--white);
+}
+
+.inner_sec_wrapper {
+	padding: 0 5%;
+	position: relative;
+}
+
+.inner_sec {
+	position: relative;
+	z-index: 2;
+	padding: 10rem 0;
+}
+
+.content p {
+	margin-top: 1rem;
+	margin-bottom: 2rem;
+}
+
+.btn_wrapper {
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: center;
+}
+
+.search {
+	margin-top: 2rem;
+}
+
+.btn_wrapper .search {
+	background-color: var(--white);
+	color: var(--lite-black);
+}
+
+.btn_wrapper .search:hover {
+	background-color: var(--blue-color);
+	color: var(--white);
+}
+
+.btn_wrapper .apply {
+	background-color: var(--blue-color);
+	color: var(--white);
+}
+
+.btn_wrapper .apply:hover {
+	background-color: var(--white);
+	color: var(--lite-black);
+}
+
+@media screen and (max-width: 360px) {
+	.btn_wrapper {
+		flex-direction: column;
+		align-items: center;
+	}
+
+	.search {
+		margin-right: 0;
+	}
+}

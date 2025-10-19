@@ -1,0 +1,81 @@
+.booking_wrapper {
+	display: flex;
+	padding: 1rem 0.5rem;
+	border-bottom: 1px solid var(--gray-border);
+	align-items: center;
+	min-width: 700px;
+}
+
+/* .booking_wrapper:first-of-type {
+	margin-top: 1rem;
+} */
+
+.index {
+	margin-right: 1rem;
+	min-width: 25px;
+	text-align: center;
+}
+
+.heading div {
+	color: var(--primary);
+	text-align: center;
+}
+
+.booking {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	width: 100%;
+}
+
+.booking div {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+
+.date {
+	min-width: 100px;
+}
+
+.time {
+	min-width: 160px;
+	display: flex;
+	flex-direction: column;
+}
+
+.time div:first-child {
+	margin-bottom: 0.25rem;
+}
+
+.vendor {
+	min-width: 145px;
+}
+
+.status {
+	min-width: 100px;
+}
+
+.accepted_btn {
+	background-color: var(--lite-green);
+	border-color: var(--green);
+	color: var(--green);
+}
+
+.status button {
+	text-transform: capitalize;
+}
+
+.subject {
+	min-width: 140px;
+}
+
+button.join {
+	justify-content: flex-end !important;
+	justify-self: flex-end;
+	min-width: max-content;
+}
+
+div.join {
+	min-width: 110px;
+}

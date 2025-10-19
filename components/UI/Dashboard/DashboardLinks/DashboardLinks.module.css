@@ -1,0 +1,125 @@
+.dasboard_sidebar {
+	padding: 1.25rem 2rem;
+}
+
+.dasboard_menuLinks {
+	padding: 0.25rem;
+	max-height: 70vh;
+	overflow-y: auto;
+}
+
+.link_wrapper {
+	display: flex;
+	align-items: center;
+	padding: 0.75rem 1.5rem;
+	border-radius: 8px;
+	margin: 0.5rem 0;
+	cursor: pointer;
+	transition: none;
+}
+
+.dasboard_menuLinks .link_wrapper {
+	padding: 0.75rem 1rem;
+}
+
+.link_wrapper svg {
+	margin-right: 1rem;
+	transition: none;
+	min-width: 25px;
+	max-width: 25px;
+	height: 25px;
+}
+
+.link_wrapper:hover {
+	background-color: var(--lite-blue);
+	color: var(--blue-color);
+}
+
+.delete_acc:hover {
+	background-color: var(--lite-red);
+	color: var(--white) !important;
+}
+
+.delete_acc:hover svg path {
+	stroke: var(--red) !important;
+}
+
+.link_wrapper:hover svg path {
+	stroke: var(--blue-color);
+}
+
+.active_link {
+	background-color: var(--lite-blue) !important;
+	color: var(--blue-color) !important;
+	position: relative;
+}
+
+/* .active_link::after {
+	content: '';
+	position: absolute;
+	top: 0;
+	left: 0;
+	width: 5px;
+	height: 100%;
+	background-color: var(--blue-color);
+} */
+
+.active_link svg path {
+	stroke: var(--blue-color);
+}
+
+.profile svg {
+	fill: var(--gray);
+}
+
+.progress_bar svg {
+	display: flex;
+	width: 80%;
+	margin: auto;
+}
+
+@media all and (max-width: 1100px) {
+	/* .name_wrapper,
+	.upload_img {
+		justify-content: center;
+	} */
+	/* .links_wrapper {
+		display: flex;
+		flex-wrap: wrap;
+		justify-content: center;
+		padding: 1rem;
+		padding-top: 0;
+	} */
+
+	/* .link_wrapper {
+		background-color: var(--gray-section);
+		margin-right: 1rem;
+	} */
+
+	.upload_img {
+		margin: 1rem;
+		padding-bottom: 1rem;
+	}
+}
+
+@media all and (max-width: 600px) {
+	/* .name_wrapper {
+		padding: 1rem;
+	} */
+
+	.link_wrapper svg {
+		margin-right: 0.5rem;
+	}
+}
+
+@media all and (max-width: 480px) {
+	/* .links_wrapper {
+		flex-direction: column;
+		justify-content: center;
+		align-items: center;
+	}
+
+	.link_wrapper {
+		width: 100%;
+	} */
+}

@@ -1,0 +1,14 @@
+.cards_wrapper {
+	display: flex;
+	align-items: center;
+	flex-wrap: wrap;
+	margin-top: 1rem;
+}
+
+.job_heading {
+	margin-right: 0.5rem;
+}
+
+.cards_wrapper a:not(:last-of-type) {
+	margin-right: 1rem;
+}

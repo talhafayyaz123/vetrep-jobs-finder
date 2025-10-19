@@ -1,0 +1,44 @@
+.comment_wrapper {
+	margin-top: 3rem;
+}
+
+.comment_wrapper h5 {
+	margin-bottom: 2rem;
+}
+
+.comment_card {
+	display: flex;
+	margin-bottom: 3rem;
+}
+
+.comment_card img,
+.comment_card svg {
+	margin-right: 2rem;
+	border-radius: 50%;
+}
+
+.comment_card img {
+	border: 1px solid var(--gray-border);
+}
+
+.comment_text span {
+	display: block;
+	font-weight: 500;
+	margin-bottom: 0.5rem;
+}
+
+@media screen and (max-width: 800px) {
+	.comment_card img,
+	.comment_card svg {
+		width: 60px;
+		height: 60px;
+	}
+}
+
+@media screen and (max-width: 600px) {
+	.comment_card img {
+		width: 50px;
+		height: 50px;
+		margin-right: 1rem;
+	}
+}

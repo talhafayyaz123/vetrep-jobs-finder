@@ -1,0 +1,304 @@
+.form {
+	position: relative;
+	padding: 0 2rem;
+}
+
+.heading {
+	text-align: center;
+}
+
+.fields_wrapper {
+	position: relative;
+	display: grid;
+	grid-template-columns: repeat(2, 1fr);
+	gap: 1rem;
+}
+
+.wrapper {
+	position: relative;
+	display: flex;
+	flex-direction: column;
+	margin-top: 0.5rem;
+}
+
+.inner_wrapper {
+	position: relative;
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: space-between;
+	width: 100%;
+}
+
+.inner_wrapper label {
+	line-height: 1.2;
+	max-width: 80%;
+	display: flex;
+	align-items: center;
+}
+
+.inner_wrapper svg {
+	width: 25px;
+	margin-left: 0.5rem;
+	cursor: pointer;
+}
+
+.input {
+	padding: 0.65rem;
+	border: 1px solid var(--gray-border);
+	border-radius: 5px;
+	width: 100%;
+	margin-top: 1rem;
+	color: var(--gray);
+	background-color: var(--white);
+}
+
+.year span {
+	color: transparent;
+}
+
+.btn {
+	margin-top: 2rem;
+}
+
+.btn svg {
+	transition: transform 0.3s ease-in-out;
+}
+
+.btn:hover svg {
+	transform: translateX(5px);
+}
+
+.custome_input {
+	margin-top: 1rem;
+}
+
+.error_msg {
+	color: var(--red);
+	font-size: 14px !important;
+}
+
+.single_col {
+	grid-column: 1 / 3;
+}
+
+/* img uploader */
+.imgs_upload_wrapper svg {
+	min-width: 22px;
+	max-width: 22px;
+}
+
+.imgs_upload_wrapper .input .input {
+	position: absolute;
+	top: 0;
+	left: 0;
+	width: 100%;
+	height: 100%;
+	opacity: 0;
+	margin: 0 !important;
+}
+
+.imgs_upload_wrapper .input {
+	position: relative;
+	display: flex;
+	align-items: center;
+	cursor: pointer;
+	transition: all 0.3s ease-in-out;
+	max-height: 45px;
+	max-width: 100%;
+	overflow: hidden;
+}
+
+.imgs_upload_wrapper .input span {
+	padding: 0 1rem;
+	line-height: 1.2;
+	line-break: anywhere;
+	align-self: flex-start;
+}
+
+.submit_loader {
+	margin-left: 0.5rem;
+}
+
+.msg {
+	margin-top: 2rem;
+}
+
+.profile_img {
+	max-width: 100px;
+	max-height: 100px;
+	border-radius: 50%;
+	outline: 1px solid var(--primary);
+	padding: 2px;
+	justify-self: center;
+}
+
+.profile_img img {
+	border-radius: 50%;
+}
+
+/* calender */
+
+.datepicker {
+	width: 100%;
+	position: absolute !important;
+	right: 0 !important;
+	z-index: 8;
+}
+
+.input_dob {
+	background-color: transparent !important;
+	cursor: pointer !important;
+}
+
+.calender_icon {
+	min-width: 22.5px;
+	max-width: 22.5px;
+	height: 22.5px;
+	position: absolute;
+	right: 2.25rem;
+	bottom: 10px;
+	cursor: pointer;
+}
+
+.cldrn_icon {
+	right: 0.5rem;
+}
+
+.calender_icon:hover {
+	transform: scale(1.1) !important;
+}
+
+.close_icon {
+	/* order: 3;
+	margin: 0; */
+	width: 17px !important;
+	height: 17px !important;
+}
+
+.close_icon_wrapper {
+	position: absolute;
+	right: 7px;
+	bottom: 12px;
+	background-color: var(--lite-red);
+	border-radius: 3px;
+	padding: 1px;
+	cursor: pointer;
+	line-height: 0.7;
+}
+
+.close_icon:hover {
+	transform: rotate(180deg) !important;
+}
+
+.video {
+	max-width: calc(100% - 4rem);
+	max-height: 70vh;
+	align-self: center;
+}
+
+.multiselect {
+	background-color: var(--lite-blue);
+	margin: 0.25rem 0.5rem 0.25rem 0;
+	/* border-radius: 5px; */
+	display: flex;
+	align-items: center;
+	font-size: 14px !important;
+	cursor: text;
+}
+
+.remove_cat {
+	margin-left: 0.5em;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	width: 25px;
+	height: 25px;
+	cursor: pointer;
+}
+
+.multiselect:hover svg {
+	transform: none;
+}
+
+.remove_cat:hover svg {
+	transform: rotate(180deg);
+}
+
+.remove_cat svg {
+	margin-left: 0;
+}
+
+.tooltip_wrapper {
+	position: relative;
+}
+
+.tooltip {
+	padding: 1rem;
+	background-color: var(--gray-section);
+	border-radius: 7.5px;
+	width: 400px;
+	line-height: 1.3;
+	position: absolute;
+	bottom: 0;
+	left: 2rem;
+	transform: scale(0);
+	transform-origin: left bottom;
+}
+
+.show_tooltip {
+	transform: scale(1);
+}
+
+.delete_btn {
+	position: absolute;
+	right: 0;
+	top: 2.8rem;
+	margin-right: 0.5rem;
+}
+
+.delete_video {
+	position: absolute;
+	right: 0;
+	margin-right: 0.5rem;
+}
+
+@media screen and (max-width: 768px) {
+	.fields_wrapper {
+		grid-template-columns: 1fr;
+	}
+
+	.single_col {
+		grid-column: 1;
+	}
+
+	.year span {
+		display: none;
+	}
+
+	.year .input {
+		margin-top: -0.5rem;
+	}
+
+	.hide_label .input {
+		margin-top: 1rem;
+	}
+}
+
+@media screen and (max-width: 576px) {
+	.form {
+		padding: 0;
+	}
+
+	.video {
+		max-width: calc(100% - 2rem);
+	}
+	.multitext {
+		width: min-content;
+	}
+}
+
+@media screen and (max-width: 360px) {
+	.datepicker {
+		right: -1rem !important;
+	}
+}

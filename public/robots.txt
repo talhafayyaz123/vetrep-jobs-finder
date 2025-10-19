@@ -1,0 +1,14 @@
+User-agent: *
+# Disallow crawling relative pages
+Disallow: /*?s=
+Disallow: /search-results/
+Disallow: /dashboard
+Disallow: /dashboard/*
+Disallow: /news?page=*
+Disallow: /cdn-cgi
+Disallow: /vet-rep-jobs?search=
+Sitemap: https://www.vetrepfinder.com/sitemap.xml
+Sitemap: https://www.vetrepfinder.com/pages-sitemap.xml
+Sitemap: https://www.vetrepfinder.com/news-sitemap.xml
+Sitemap: https://www.vetrepfinder.com/states-sitemap.xml
+Sitemap: https://www.vetrepfinder.com/images-sitemap.xml

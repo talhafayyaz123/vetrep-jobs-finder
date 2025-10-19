@@ -1,0 +1,19 @@
+.heading_wrapper {
+	margin-bottom: 3rem;
+	text-align: left;
+}
+
+.category_wrapper a:not(:last-of-type) {
+	margin-right: 1.25rem;
+}
+
+.page_loader {
+	margin-left: 1rem;
+}
+
+.pagination_btn_wrapper {
+	margin-top: 2rem;
+	display: flex;
+	justify-content: center;
+	width: 100%;
+}

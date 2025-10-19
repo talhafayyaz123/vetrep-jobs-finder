@@ -1,0 +1,103 @@
+.info_col_wrapper {
+	height: 100%;
+}
+
+.info_col {
+	height: max-content;
+	position: sticky;
+	top: 80px;
+}
+
+.btn_wrapper {
+	display: flex;
+	align-items: center;
+	justify-content: flex-end;
+}
+
+.apply_btn {
+	position: relative;
+	text-align: center;
+	white-space: nowrap;
+	border-radius: 8px;
+	font-weight: 400;
+	width: 100%;
+}
+
+/*  */
+.cmpny_profile {
+	padding: 1.8rem;
+	background: var(--new-lite-white);
+	border-radius: 8px;
+	margin-bottom: 1.25rem;
+	margin-top: 1.25rem;
+}
+
+.cmpny_name {
+	display: flex;
+	align-items: center;
+	margin-bottom: 1.5rem;
+}
+
+.cmpny_name .logo {
+	margin-right: 1.25rem;
+}
+
+.logo img {
+	border-radius: 8px;
+}
+
+.cmpny_pro_view a {
+	color: var(--blue-color);
+}
+
+.text_wrapper {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	margin-bottom: 1.25rem;
+}
+
+.text_wrapper p {
+	font-weight: 500;
+	font-size: 1rem;
+	color: var(--lite-black);
+}
+
+.text_wrapper span {
+	font-weight: 500;
+	color: var(--lite-gray);
+}
+
+.chat_btn {
+	width: 100%;
+}
+
+.chat_btn:disabled {
+	background-color: var(--gray-icon);
+}
+
+/* .socail_links {
+	display: flex;
+	align-items: center;
+}
+
+.socail_links a:not(:last-of-type) {
+	margin-right: 0.75rem;
+}
+
+.cmpny_link {
+	width: 100%;
+}
+
+.cmpny_link button {
+	background: var(--lite-blue);
+	color: var(--blue-color);
+	border-radius: 8px;
+	width: 100%;
+	transition: all 0.3s ease;
+}
+
+.cmpny_link button:hover {
+	background: var(--blue-color);
+	color: var(--white);
+} */

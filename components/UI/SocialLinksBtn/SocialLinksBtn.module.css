@@ -1,0 +1,72 @@
+.share_btn_wrapper {
+	display: flex;
+	align-items: center;
+}
+
+.share_btn_wrapper p {
+	margin-right: 1rem;
+}
+
+.share_btn {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+}
+
+.share_btn p {
+	font-size: 1rem;
+	font-weight: 500;
+	margin-right: 1rem;
+}
+
+.share_btn a {
+	padding: 0.75rem 1.5rem;
+	color: var(--white);
+	border-radius: 8px;
+	margin: 0.5rem 0;
+}
+
+.share_btn a:hover {
+	opacity: 0.8;
+}
+
+.share_btn .facebook {
+	background-color: #3b5998;
+	margin-right: 0.75rem;
+}
+
+.share_btn .twitter {
+	background-color: var(--black);
+	margin-right: 0.75rem;
+}
+
+.twitter svg {
+	width: 15px;
+	fill: var(--white);
+}
+
+.share_btn .linkedin {
+	background-color: #007bb5;
+	margin-right: 0.75rem;
+}
+
+.share_btn .google {
+	background-color: #dd4b39;
+}
+
+@media screen and (max-width: 800px) {
+	.share_btn_wrapper {
+		flex-direction: column;
+		align-items: flex-start;
+	}
+}
+
+@media all and (max-width: 600px) {
+	.share_btn {
+		flex-wrap: wrap;
+	}
+
+	.share_btn p {
+		flex-basis: 100%;
+	}
+}

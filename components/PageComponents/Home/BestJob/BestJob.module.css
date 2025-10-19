@@ -1,0 +1,75 @@
+.job_wrapper {
+	position: relative;
+	overflow: hidden;
+}
+
+.inner_sec {
+	position: relative;
+	z-index: 2;
+	padding-top: 6rem;
+	padding-bottom: 6rem;
+}
+
+.card_wrapper {
+	display: flex;
+	justify-content: space-between;
+}
+
+.card1 svg {
+	color: var(--white);
+	margin-right: 1.5rem;
+}
+
+.card1 {
+	padding: 40px 80px 40px 50px;
+	display: flex;
+	background-color: var(--navy-blue);
+	border-radius: 8px;
+	max-width: 520px;
+}
+
+.card2 {
+	padding: 40px 80px 40px 50px;
+	display: flex;
+	background-color: var(--blue-color);
+	border-radius: 8px;
+	max-width: 520px;
+}
+
+.card1,
+.card2 {
+	margin: 0.75rem 1rem;
+}
+
+.card2 svg {
+	color: var(--white);
+	margin-right: 1.5rem;
+}
+
+/* .card2 .content {
+	text-align: right;
+} */
+
+.card1 .content h5,
+.card2 .content h5 {
+	margin-bottom: 0.75rem;
+}
+
+@media all and (max-width: 1100px) {
+	.card_wrapper {
+		flex-direction: column;
+		align-items: center;
+	}
+}
+
+@media all and (max-width: 600px) {
+	.card1 {
+		padding: 40px;
+		flex-direction: column;
+	}
+
+	.card2 {
+		padding: 40px;
+		flex-direction: column;
+	}
+}

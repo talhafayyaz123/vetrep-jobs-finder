@@ -1,0 +1,4 @@
+.listing_wrapper {
+	grid-column: 2 / 5;
+	order: 2;
+}

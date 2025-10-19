@@ -1,0 +1,244 @@
+.listing_result_wrapper {
+	padding: 2rem 0 2.5rem 0.5rem;
+	position: relative;
+	min-height: 400px;
+}
+
+.remove_padding {
+	padding: 0 2rem 2rem;
+	position: relative;
+	min-height: 400px;
+}
+
+.listing_result_filter {
+	display: flex;
+	justify-content: space-between;
+	align-items: flex-start;
+	margin-bottom: 1.8rem;
+	flex-wrap: wrap;
+}
+
+.listing_result_filter .total_result {
+	margin: 0 0.75rem 0.5rem 0;
+}
+
+.resest_btn_wrapper {
+	display: flex;
+	align-items: center;
+	flex-wrap: wrap;
+}
+
+.resest_btn_wrapper .reset_btn,
+.resest_btn_wrapper .sort_wrapper {
+	margin-right: 0.75rem;
+}
+
+.reset_btn {
+	background-color: var(--red);
+	color: var(--white);
+}
+
+.reset_btn,
+.mob_filter_btn_btns button {
+	padding: 0.5rem 1rem;
+}
+
+.reset_btn:hover {
+	background-color: var(--dark-red);
+}
+
+.featured_wrapper {
+	display: grid;
+	grid-template-columns: repeat(2, 1fr);
+	gap: 1.5rem;
+	/* max-width: calc(100% - 300px); */
+}
+
+.result_filter_wrapper {
+	background-color: var(--new-lite-white);
+	padding: 2rem 1rem;
+}
+
+.result_filter_wrapper h5 {
+	color: var(--lite-black);
+	margin-bottom: 0.5rem;
+}
+
+/* dropdown */
+.dropdown_wrapper,
+.sort_wrapper {
+	display: flex;
+	align-items: center;
+	font-size: 12px;
+}
+
+.dropdown_container {
+	position: relative;
+	/* margin: 0 1rem; */
+}
+
+.dropdown_wrapper {
+	padding: 0.75rem 1rem;
+	width: 200px;
+	justify-content: space-between;
+}
+
+.dropdown_wrapper {
+	background-color: var(--white);
+	border: 1px solid var(--gray-border);
+	-webkit-border-radius: 8px;
+	-moz-border-radius: 8px;
+	-ms-border-radius: 8px;
+	-o-border-radius: 8px;
+	border-radius: 8px;
+	cursor: pointer;
+	transition: all 0.3s ease-in-out;
+}
+
+/* .dropdown_wrapper:hover {
+	border-color: var(--lite-blue);
+} */
+
+.active_view {
+	border-color: var(--blue-color);
+}
+
+.dropdown_wrapper svg {
+	min-width: 15px;
+	max-width: 15px;
+	margin-left: 5px;
+}
+
+.dropdown_menu {
+	position: absolute;
+	top: 3rem;
+	right: 0;
+	background-color: var(--white);
+	width: 200px;
+	z-index: 9;
+	-webkit-border-radius: 8px;
+	-moz-border-radius: 8px;
+	-ms-border-radius: 8px;
+	-o-border-radius: 8px;
+	border-radius: 8px;
+	border: 1px solid var(--gray-border);
+	box-shadow: 0 3px 18px var(--dark-shadow);
+	overflow: hidden;
+}
+
+.dropdown_menu li {
+	cursor: pointer;
+	padding: 0.5rem 1rem;
+	color: var(--lite-gray);
+}
+
+.dropdown_menu li:first-of-type {
+	margin-top: 0.5rem;
+}
+
+.dropdown_menu li:last-of-type {
+	margin-bottom: 0.75rem;
+}
+
+.active_sort {
+	background-color: var(--blue-color);
+	position: relative;
+	color: var(--white) !important;
+}
+
+/* .active_sort::after {
+	content: '';
+	position: absolute;
+	top: 0;
+	left: 0;
+	width: 4px;
+	height: 100%;
+	background-color: var(--primary);
+} */
+
+.dropdown_menu li:hover:not(.active_sort) {
+	background-color: var(--lite-blue);
+	color: var(--lite-gray);
+}
+
+.mob_filter_btn_btns {
+	display: none;
+}
+
+/* pagination */
+.page_loader {
+	margin-left: 1rem;
+}
+
+.pagination_btn_wrapper {
+	margin-top: 2rem;
+	display: flex;
+	justify-content: center;
+	width: 100%;
+}
+
+@media all and (max-width: 1100px) {
+	.mob_filter_btn_btns {
+		display: block;
+	}
+
+	.featured_wrapper {
+		gap: 1rem;
+	}
+}
+
+@media all and (max-width: 800px) {
+	.featured_wrapper {
+		grid-template-columns: 1fr;
+	}
+}
+
+@media all and (max-width: 600px) {
+	.listing_result_filter {
+		flex-direction: column;
+		align-items: center;
+	}
+
+	.mob_filter_btn_btns {
+		order: 1;
+	}
+
+	.listing_result_wrapper {
+		padding: 1rem;
+	}
+
+	.remove_padding {
+		padding: 0 1rem 1rem;
+	}
+
+	.resest_btn_wrapper {
+		flex-direction: column-reverse;
+	}
+
+	.sort_wrapper {
+		margin: 1rem 0;
+	}
+}
+
+@media all and (max-width: 480px) {
+	.dropdown_wrapper {
+		padding: 0.5rem;
+		-webkit-border-radius: 7.5px;
+		-moz-border-radius: 7.5px;
+		-ms-border-radius: 7.5px;
+		-o-border-radius: 7.5px;
+		border-radius: 7.5px;
+		width: 200px;
+	}
+}
+
+@media all and (max-width: 360px) {
+	.sort_wrapper {
+		margin-top: 0.5rem;
+		margin-bottom: 0.5rem;
+	}
+
+	.dropdown_menu {
+		width: 225px;
+	}
+}

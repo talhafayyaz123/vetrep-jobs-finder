@@ -1,0 +1,20 @@
+.no_img img {
+	width: 200px !important;
+	height: 200px !important;
+	margin: auto;
+}
+
+.img_wrapper {
+	position: relative;
+	width: 100%;
+	padding-top: 60%;
+	border-radius: 10px;
+	margin-bottom: 1rem;
+	overflow: hidden;
+}
+@media screen and (max-width: 800px) {
+	.no_img img {
+		width: 150px !important;
+		height: 150px !important;
+	}
+}

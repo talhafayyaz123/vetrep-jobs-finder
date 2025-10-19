@@ -1,0 +1,59 @@
+.job_alerts_wrapper {
+	background-color: var(--white);
+	padding: 2rem;
+	border-radius: 8px;
+	height: 100%;
+}
+
+.heading_wrapper {
+	margin-bottom: 2.5rem;
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+}
+
+/* card */
+.job_alerts_inner_wrapper {
+	display: grid;
+	grid-template-columns: repeat(2, 1fr);
+	gap: 1.5rem;
+	width: 100%;
+}
+
+.page_loader {
+	margin-left: 1rem;
+}
+
+.pagination_btn_wrapper {
+	margin-top: 2rem;
+	display: flex;
+	justify-content: center;
+	width: 100%;
+}
+
+@media all and (max-width: 800px) {
+	.job_alerts_wrapper {
+		padding: 2rem 1rem;
+		min-height: 70vh;
+	}
+
+	.job_alerts_inner_wrapper {
+		grid-template-columns: 1fr;
+	}
+}
+
+@media all and (max-width: 600px) {
+	.job_alerts_wrapper {
+		padding: 1rem;
+	}
+}
+
+@media all and (max-width: 480px) {
+	.heading_wrapper {
+		flex-wrap: wrap;
+	}
+
+	.heading_wrapper h5 {
+		margin: 0.5rem 0.5rem 0.5rem 0;
+	}
+}

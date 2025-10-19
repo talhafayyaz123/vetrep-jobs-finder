@@ -1,0 +1,19 @@
+.left_col {
+	grid-column: 1;
+	background-color: var(--new-lite-white);
+	height: max-content;
+	order: 1;
+	min-width: 300px;
+}
+
+@media all and (max-width: 1024px) {
+	.left_col {
+		order: 2;
+	}
+}
+
+@media all and (max-width: 1024px) {
+	.left_col {
+		min-width: initial;
+	}
+}

@@ -1,0 +1,16 @@
+.job_hero {
+	position: relative;
+}
+
+.job_hero_wrapper {
+	display: grid;
+	grid-template-columns: repeat(3, 1fr);
+	width: 100%;
+	gap: 1.5rem;
+}
+
+@media all and (max-width: 1100px) {
+	.job_hero_wrapper {
+		display: block;
+	}
+}

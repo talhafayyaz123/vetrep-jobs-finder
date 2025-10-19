@@ -1,0 +1,13 @@
+.listing_container {
+	display: grid;
+	grid-template-columns: repeat(4, 1fr);
+	gap: 1rem;
+	height: 100%;
+}
+
+@media all and (max-width: 1100px) {
+	.listing_container {
+		display: block;
+		/* grid-template-columns: 1fr; */
+	}
+}

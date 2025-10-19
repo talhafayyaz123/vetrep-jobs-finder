@@ -1,0 +1,39 @@
+.no_access {
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+	min-height: 70vh;
+	background-color: var(--white);
+}
+
+.no_access svg {
+	width: 600px;
+}
+
+.no_access h4 {
+	margin-top: 2rem;
+	text-align: center;
+}
+
+.btn {
+	margin-top: 2rem;
+}
+
+@media screen and (max-width: 1440px) {
+	.no_access svg {
+		width: 30%;
+	}
+}
+
+@media screen and (max-width: 768px) {
+	.no_access svg {
+		width: 90%;
+	}
+}
+
+@media screen and (max-width: 576px) {
+	.no_access svg {
+		width: 100%;
+	}
+}

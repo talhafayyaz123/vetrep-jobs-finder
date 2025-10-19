@@ -1,0 +1,68 @@
+.loader {
+	width: 25px;
+	height: 25px;
+}
+
+.wishlist_icon {
+	width: 25px;
+	cursor: pointer;
+}
+
+.wishlist_icon:hover {
+	fill: var(--primary);
+}
+
+.added_to_wishlist {
+	fill: var(--primary);
+}
+
+/*  */
+.bkmrk_btn {
+	display: flex;
+	height: 50px;
+	width: 60px;
+	padding: 0;
+	text-align: center;
+	justify-content: center;
+	cursor: pointer;
+	border-radius: 8px;
+	margin-left: 1rem;
+	background: var(--lite-blue);
+}
+
+.added_bkmrk_btn {
+	display: flex;
+	height: 50px;
+	width: 60px;
+	padding: 0;
+	text-align: center;
+	justify-content: center;
+	cursor: pointer;
+	border-radius: 8px;
+	margin-left: 1rem;
+	background-color: var(--blue-color);
+}
+
+/* .bkmrk_btn:hover {
+	color: var(--white);
+	background: var(--blue-color);
+} */
+.bkmrk_btn svg,
+.added_bkmrk_btn svg {
+	margin: 0 !important;
+}
+
+.bkmrk_span {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	width: 2rem;
+	height: 2rem;
+	border-radius: 50%;
+	background-color: var(--white);
+	cursor: pointer;
+}
+
+.bkmrk_span:hover {
+	background-color: var(--lite-blue);
+}

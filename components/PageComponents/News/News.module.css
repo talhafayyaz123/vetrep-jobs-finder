@@ -1,0 +1,34 @@
+.heading_wrapper {
+	margin-bottom: 3rem;
+	text-align: left;
+}
+
+.news_wrapper {
+	display: grid;
+	grid-template-columns: repeat(3, 1fr);
+	gap: 1.5rem;
+}
+
+.page_loader {
+	margin-left: 1rem;
+}
+
+.pagination_btn_wrapper {
+	margin-top: 2rem;
+	display: flex;
+	justify-content: center;
+	width: 100%;
+}
+
+@media all and (max-width: 1100px) {
+	.news_wrapper {
+		grid-template-columns: repeat(2, 1fr);
+		gap: 1rem;
+	}
+}
+
+@media all and (max-width: 600px) {
+	.news_wrapper {
+		grid-template-columns: 1fr;
+	}
+}

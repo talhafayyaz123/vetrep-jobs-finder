@@ -1,0 +1,25 @@
+.hero {
+	background-color: var(--lite-blue);
+}
+
+.sml_hero {
+	width: 100%;
+	text-align: center;
+	padding-top: 2.5rem;
+}
+
+.dynamic_data .bold {
+	color: var(--black) !important;
+	font-weight: 500;
+	margin-right: 3px;
+}
+
+.dynamic_data h5 {
+	margin-top: 1rem;
+	margin-bottom: 0.5rem;
+	color: var(--black);
+}
+
+.dynamic_data .num {
+	list-style-type: decimal;
+}
